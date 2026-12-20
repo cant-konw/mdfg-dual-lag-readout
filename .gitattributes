@@ -1,0 +1,5 @@
+* text=auto eol=lf
+inputs/*.json -text
+*.npz binary
+*.pdf binary
+*.png binary

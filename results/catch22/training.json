@@ -1,0 +1,109 @@
+{
+  "dataset": "reDROZY",
+  "features_in_order": [
+    "CO_trev_1_num",
+    "CO_HistogramAMI_even_2_5"
+  ],
+  "pycatch22_version": "0.4.5",
+  "numpy_version": "1.26.4",
+  "sklearn_version": "1.4.2",
+  "side_readout": {
+    "feature": "catch22_pair",
+    "group": "baseline",
+    "floor": 0.02,
+    "c_value": 1.0,
+    "side_weight": 0.5
+  },
+  "threshold": 0.5,
+  "positive_rule": "probability > threshold",
+  "logistic_solver": "lbfgs",
+  "logistic_tol": 1e-08,
+  "logistic_max_iter": 3000,
+  "protocol_sha256": "ff6347ed1a63606f7cc84f257775cac00dfcecf9280d2303a495ba45b04c502a",
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "epochs": [
+    196,
+    197,
+    198,
+    199,
+    200
+  ],
+  "fit": {
+    "dev": {
+      "fold_1": {
+        "training_clips": 222,
+        "mean": [
+          -0.0025326068582724693,
+          0.1480925646573888
+        ],
+        "scale": [
+          0.6619397232918474,
+          0.09297452417394671
+        ],
+        "coefficient": [
+          0.022448174815243128,
+          0.5599649245430581
+        ],
+        "intercept": 0.5612976194838971,
+        "floor_hits": 0
+      },
+      "fold_2": {
+        "training_clips": 223,
+        "mean": [
+          -0.018554970348548673,
+          0.15235598480875479
+        ],
+        "scale": [
+          0.6693376898354901,
+          0.09146215821098412
+        ],
+        "coefficient": [
+          0.017517452187555346,
+          0.7074073084823939
+        ],
+        "intercept": 0.4493427620485509,
+        "floor_hits": 0
+      },
+      "fold_3": {
+        "training_clips": 223,
+        "mean": [
+          -0.06955275560578876,
+          0.14005029381716483
+        ],
+        "scale": [
+          0.7076078256817936,
+          0.08508691378768678
+        ],
+        "coefficient": [
+          0.02324336136586885,
+          0.5780326618427436
+        ],
+        "intercept": 0.5296768615416424,
+        "floor_hits": 0
+      }
+    },
+    "release": {
+      "release_1": {
+        "training_clips": 334,
+        "mean": [
+          -0.030254882650230124,
+          0.14683106210706653
+        ],
+        "scale": [
+          0.6805498511628252,
+          0.09004638820331935
+        ],
+        "coefficient": [
+          0.01902236269015142,
+          0.6174756007445784
+        ],
+        "intercept": 0.513886347547367,
+        "floor_hits": 0
+      }
+    }
+  }
+}

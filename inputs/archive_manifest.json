@@ -1,0 +1,30 @@
+{
+  "dev": {
+    "reDROZY": {
+      "prediction_file_sha256": "170ab4390fe718e94792f73c6140b8dd10838f423762918fcceee1a05ee421d8",
+      "bundled_sha256": "704071a43d02b7ba4c9fa631336a9ea64ee8de9b57a034fd1d3ea326bfda7400",
+      "clips": 334,
+      "representation": "Archived binary logit margins; metadata only; labels obtained from the author release."
+    },
+    "reRLDD": {
+      "prediction_file_sha256": "9f4f82113192750362b1b8e0dcb2685ebf0b1b04c36baa19a51ad573699aac99",
+      "bundled_sha256": "0a2366e60f4f46959691d6b1f4a2a46de12758e9a489b624e959742e6260b6ec",
+      "clips": 301,
+      "representation": "Archived binary logit margins; metadata only; labels obtained from the author release."
+    }
+  },
+  "release": {
+    "reDROZY": {
+      "prediction_file_sha256": "6428ece4f6e520b4bc9c71eb152fa8cb00aae32f4876d4761b7b854927bbe35f",
+      "bundled_sha256": "176a5158eb32ac133153a7ca9ea02a3bd55e8140a6b910ff46ec016a5841fd13",
+      "clips": 171,
+      "representation": "Archived binary logit margins; metadata only; labels obtained from the author release."
+    },
+    "reRLDD": {
+      "prediction_file_sha256": "677a634fb037501e9d040c48a7686adb450f45870d7c4935d4b272e243d44cb3",
+      "bundled_sha256": "92ae753a677c7819ab811916172be87c58d94e37ad2e5f4330ec356fc1e27e48",
+      "clips": 157,
+      "representation": "Archived binary logit margins; metadata only; labels obtained from the author release."
+    }
+  }
+}
