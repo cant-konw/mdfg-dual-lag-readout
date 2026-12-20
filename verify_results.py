@@ -77,6 +77,10 @@ def verify_controls(reproduced):
             reference = expected["partitions"][partition]["fresh_summary"][reference_key]
             for statistic in ("mean", "sample_sd", "min", "max"):
                 np.testing.assert_allclose(measured[statistic], reference[statistic], atol=ATOL, rtol=0)
+            for seed, reference_metrics in expected["partitions"][partition]["per_permutation"].items():
+                observed = actual["partitions"][partition]["metrics"][f"whole_{seed}"]["mean"][metric]
+                np.testing.assert_allclose(observed, reference_metrics[reference_key], atol=ATOL, rtol=0,
+                                           err_msg=f"{partition}/shuffle_{seed}/{metric}")
         for parity in actual["partitions"][partition]["parity"].values():
             assert parity["different_decisions"] == 0
     print("All 20 fresh whole-clip shuffles and archived order-control decisions match.")

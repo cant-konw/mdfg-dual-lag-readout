@@ -129,7 +129,7 @@ def archived_predictions(protocol, dataset, partition, labels, folds):
         probabilities = {name: expit(archive[key]) for name, key in ARCHIVED_CASES.items()}
     for values in probabilities.values():
         if values.shape != (len(protocol["seeds"]), len(protocol["score_epochs"]), len(labels)) or not np.isfinite(values).all():
-            raise ValueError(f"Unexpected stream shape or values at {parent}")
+            raise ValueError(f"Unexpected stream shape or values at {path}")
     return probabilities, fold_ids, receipt
 
 
